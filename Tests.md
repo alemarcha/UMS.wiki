@@ -26,6 +26,7 @@ List of test currently working.
 ## Roles
 
     (2.0), Create a new role.
+    (2.0.1), Try to create a new role with missing field roleName.
     (2.1), Update role /api/roles/:role/update.
     (2.2), Disable role.
     (2.3), Create another role.
@@ -34,6 +35,7 @@ List of test currently working.
 ## Permissions
 
     (3.0), Create a new permission.
+    (3.0.1), Try to create a new permission with missing field permissionName.
     (3.1), Update a permission.
     (3.2), Disable permission.
     (3.3), Create another permission.
