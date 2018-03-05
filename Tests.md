@@ -30,6 +30,9 @@ List of test currently working.
     (2.2), Disable role.
     (2.3), Create another role.
     (2.4), Update a role with a name already in use.
+
+## Permissions
+
     (3.0), Create a new permission.
     (3.1), Update a permission.
     (3.2), Disable permission.
