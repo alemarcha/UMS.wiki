@@ -31,7 +31,7 @@ List of test currently working.
     (2.4), Update a role with a name already in use.
     (2.5.0), Create another role in order to use an array of roles.
     (2.5.1), Update user with an array of roles.
-    (2.5.2), Try to update a user with a role that does not exist.
+    (2.5.2), Try to update a user with a role element that does not exist.
 
 ## Permissions
 
@@ -41,3 +41,7 @@ List of test currently working.
     (3.2), Disable permission.
     (3.3), Create another permission.
     (3.4), Update a permission with a name already in use.
+    (3.5.0), Create another permission in order to use an array of permissions.
+    (3.5.1), Update a role with an array of permissions.
+    (3.5.2), Try to update a role with a permission element that does not exist
+    
