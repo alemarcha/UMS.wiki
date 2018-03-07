@@ -1,5 +1,3 @@
-# Tests
-
 List of test currently working.
 
 ## API
