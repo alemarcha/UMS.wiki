@@ -9,20 +9,19 @@ List of test currently working.
 
 ## User
 
-    (1.0), POST User Register created OK.
-    (1.1), POST User Register duplicated.
-    (1.2), POST User Register created to Update OK.
-    (1.3), POST User Register error email empty.
-    (1.4), POST User Register error firstName empty.
-    (1.5), POST User Register error lastname empty.
-    (1.6), POST User Register error password empty.
-    (1.7), PUT Update incorrect user /api/users/
-    (1.8), PUT Update correct user /api/users/
+    (1.0), Register a new user.
+    (1.1), User Register that is duplicated
+    (1.2), User Register created to Update.
+    (1.3), User Register error with a empty email.
+    (1.4), User Register error with a empty firstName.
+    (1.5), User Register error with a empty lastname.
+    (1.6), User Register error with a empty password.
+    (1.7), Update a incorrect user.
+    (1.8), Update a correct user successfully.
     (1.9), Disable user.
-    (1.10), Log-in user in the system /api/users/login.
+    (1.10), Log-in user in the system.
     (1.11), Try to access with incorrect password.
     (1.12), Try to access with incorrect email.
-    (1.13), PUT Update user with two roles
 
 ## Roles
 
@@ -32,6 +31,10 @@ List of test currently working.
     (2.2), Disable role.
     (2.3), Create another role.
     (2.4), Update a role with a name already in use.
+    (2.5.0), Create another role in order to use an array of roles.
+    (2.5.1), Update user with an array of roles.
+    (2.5.2), Try to update a user with a role that the user already has.
+    (2.5.3), Try to update a user with a role that does not exist.
 
 ## Permissions
 
