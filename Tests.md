@@ -33,8 +33,7 @@ List of test currently working.
     (2.4), Update a role with a name already in use.
     (2.5.0), Create another role in order to use an array of roles.
     (2.5.1), Update user with an array of roles.
-    (2.5.2), Try to update a user with a role that the user already has.
-    (2.5.3), Try to update a user with a role that does not exist.
+    (2.5.2), Try to update a user with a role that does not exist.
 
 ## Permissions
 
