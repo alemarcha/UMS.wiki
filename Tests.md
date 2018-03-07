@@ -22,6 +22,7 @@ List of test currently working.
     (1.10), Log-in user in the system /api/users/login.
     (1.11), Try to access with incorrect password.
     (1.12), Try to access with incorrect email.
+    (1.13), PUT Update user with two roles
 
 ## Roles
 
