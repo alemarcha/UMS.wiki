@@ -48,6 +48,7 @@ List of test currently working.
     (3.5.1), Update a role with an array of permissions.
     (3.5.2), Try to update a role with a permission element that does not exist.
     (3.5.3), Update a role with an array of permissions with a permission disabled.
+
     (4.0), Register a new user with an array of roles.
     (4.1), Try to register a new user with an invalid array of roles.
     (4.2), Create another role with an array of permissions.
