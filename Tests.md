@@ -26,7 +26,6 @@ List of test currently working.
     (1.1.8), 201, POST /api/users/register Register a new user with and array of roles
     (1.1.9), 400, POST /api/users/register Try to register a new user with an invalid array of roles.
 
-
 ## User Update
     (1.2.0), 409, PUT /api/users/:email/update User updated user duplicate email
     (1.2.1), 200, PUT /api/users/:email/update Update correct user
@@ -47,7 +46,19 @@ List of test currently working.
     (1.4.3), 401, POST /api/users/login Try to access with incorrect password
     (1.4.4), 401, POST /api/users/login Try to access with incorrect email
 ## User delete
-    (1.5.0), 200, Disable user
+    (1.5.0), 200, GET /api/users/search Disable user
+
+## User search
+    (1.6.0), 200, /api/users/search Search  1 user by email which is not active
+    (1.6.1), 200, /api/users/search Search 1 active users by exacly match email which is not active
+    (1.6.2), 200, /api/users/search Search active users by email which does not exists
+    (1.6.3), 200, /api/users/search Search 2 active users  by name
+    (1.6.4), 200, /api/users/search Search active users by name  which do not exist
+    (1.6.5), 200, /api/users/search Search active users by lastname
+    (1.6.6), 200, /api/users/search Search active users by lastname  which do not exist 
+    (1.6.7), 200, /api/users/search Search 2 active users by roles
+    (1.6.8), 200, /api/users/search Search 1active users by roles
+
 ## Role create
     (2.0.0), 201, POST /api/roles/create Create a new role
     (2.0.1), 201, POST /api/roles/create Create another role
@@ -68,6 +79,13 @@ List of test currently working.
 ## Role delete
     (2.2.0), 200, DELETE /api/roles/:role/delete Disable role
 
+## Role search
+    (2.3.0), 200, GET /api/roles/search Search 2 roles by name which are active
+    (2.3.1), 200, GET /api/roles/search Search  1 role by name which is not active
+    (2.3.2), 200, GET /api/roles/search Search roles by name which does not exist
+    (2.3.3), 200, GET /api/roles/search Search active roles by permissions
+    (2.3.4), 200, GET /api/roles/search Search active roles by permissions
+
 ## Permission create
     (3.0.0), 201, POST /api/permissions/create Create a new permission
     (3.0.1), 201, POST /api/permissions/create Create another permission
@@ -81,3 +99,9 @@ List of test currently working.
 
 ## Permission delete
     (3.2.0), 200, DELETE /api/permissions/:permission/delete Disable permission
+
+## Permission search
+    (3.3.0), 200, GET /api/permissions/search Search 1 permissions by name which is active
+    (3.3.1), 200, GET /api/permissions/search Search 1 permissions by name which is not active
+    (3.3.2), 200, GET /api/permissions/search Search permissions by name which does not exist
+
