@@ -1,13 +1,44 @@
 List of test currently working.
 
-## API
+## API Off-topic
 
     (0.0), GET /
     (0.1), GET /api/ping response.
+    (0.1.1), GET /api/asfsz Handle 404 error test
 
-## User
+## User Valid JWT and refresh
+    (1.0.0), GET /api/users/validJWT with jwt expired
+    (1.0.1), GET /api/users/validJWT with jwt hashed with different secret key
+    (1.0.2), 200, GET /api/users/validJWT Check if JWT save after login is valid
+    (1.0.3), 401, GET /api/users/refreshJWT Check if Try to refresh invalid token
+    (1.0.4), 401, GET /api/users/refreshJWT Try to refresh an expired token
+    (1.0.5), 200, GET /api/users/refreshJWT Try to refresh a valid token
 
-    (1.0), Register a new user.
+## User register
+    (1.1.0), POST /api/users/register Register a new user
+    (1.1.1), POST /api/users/register User Register created to Update.
+    (1.1.2), POST /api/users/register Register a new user
+    (1.1.3), POST /api/users/register User Register that is duplicated
+    (1.1.4), POST /api/users/register User Register error with a empty email
+    (1.1.5), POST /api/users/register User Register error with a empty firstName.
+    (1.1.6), POST /api/users/register User Register error with a empty lastname.
+    (1.1.7), POST /api/users/register User Register error with a empty password.
+## User Update
+    (1.2.0), 409, PUT /api/users/:email/update User updated user duplicate email
+    (1.2.1), 200, PUT /api/users/:email/update Update correct user
+## User Update Password
+    (1.3.0), PUT /api/users/:email/updatePassword Update password with no correct current password
+    (1.3.1), PUT /api/users/:email/updatePassword Update password with empty current password 
+    (1.3.2), PUT /api/users/:email/updatePassword Update password with empty new password
+    (1.3.3), PUT /api/users/:email/updatePassword Update password with not equals new password 
+    (1.3.4), PUT /api/users/:email/updatePassword Update password correct user 
+## User login
+    (1.4.0), 200, POST /api/users/login Log-in user in the system with new Password
+    (1.4.1), 401, POST /api/users/login Log-in user in the system with old Password
+    (1.4.2), 200, POST /api/users/login Log-in user in the system
+    (1.4.0), POST /api/users/login Log-in user in the system
+    (1.4.0), POST /api/users/login Log-in user in the system
+
     (1.1), User Register that is duplicated
     (1.2), User Register created to Update.
     (1.3), User Register error with a empty email.
