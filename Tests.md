@@ -26,18 +26,47 @@ List of test currently working.
 ## User Update
     (1.2.0), 409, PUT /api/users/:email/update User updated user duplicate email
     (1.2.1), 200, PUT /api/users/:email/update Update correct user
+    (1.2.2), 200, PUT /api/users/:email/update  Update user with an array of roles
+    (1.2.3), 400, PUT /api/users/:email/update Try to update user with an array of roles that are disabled
+    (1.2.4), 400, PUT /api/users/:email/update  Try to update a user with a role that does not exist
 ## User Update Password
     (1.3.0), PUT /api/users/:email/updatePassword Update password with no correct current password
     (1.3.1), PUT /api/users/:email/updatePassword Update password with empty current password 
     (1.3.2), PUT /api/users/:email/updatePassword Update password with empty new password
     (1.3.3), PUT /api/users/:email/updatePassword Update password with not equals new password 
     (1.3.4), PUT /api/users/:email/updatePassword Update password correct user 
+    (1.3.5), PUT /api/users/:email/updatePassword Update password with no correct current password
 ## User login
     (1.4.0), 200, POST /api/users/login Log-in user in the system with new Password
     (1.4.1), 401, POST /api/users/login Log-in user in the system with old Password
     (1.4.2), 200, POST /api/users/login Log-in user in the system
-    (1.4.0), POST /api/users/login Log-in user in the system
-    (1.4.0), POST /api/users/login Log-in user in the system
+    (1.4.3), 401, POST /api/users/login Try to access with incorrect password
+    (1.4.4), 401, POST /api/users/login Try to access with incorrect email
+## User delete
+    (1.5.0), 200, Disable user
+## Role create
+    (2.0.0), 201, POST /api/roles/create Create a new role
+    (2.0.1), 201, POST /api/roles/create Create another role
+    (2.0.2), 201, POST /api/roles/create Create another role in order to use an array of roles
+    (2.0.3), 400, POST /api/roles/create Try to create a new role with missing field roleName
+    (2.0.4), 409, POST /api/roles/create Try to create a role with a name already in use.
+
+## Role update
+    (2.1.0), 200, PUT /api/roles/:role/update Update role
+    (2.1.1), 409, PUT /api/roles/:role/update Try to update a role with a name already in use
+    (2.1.0), 200, PUT /api/roles/:role/update Update role
+    (2.1.0), 200, PUT /api/roles/:role/update Update role
+
+## Role delete
+    (2.2.0), 200, DELETE /api/roles/:role/delete Disable role
+
+## Permission create
+    (3.0.0), 201, POST /api/permissions/create Create a new permission
+    (3.0.1), 201, POST /api/permissions/create Create another permission
+    (3.0.2), 201, POST /api/permissions/create Create another permission in order to use an array of permissions
+    (3.0.3), 409, POST /api/permissions/create Try to create a permission with a name already in use.
+    (3.0.4), 400, POST /api/permissions/create Try to create a new permission with missing field permissionName.
+
 
     (1.1), User Register that is duplicated
     (1.2), User Register created to Update.
